@@ -1,0 +1,160 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    margin: 0;
+    padding: 30px;
+}
+
+/* HEADER */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #e2e8f0;
+}
+
+.navbar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.navbar button {
+    background: #1e293b;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+.hidden {
+    display: none;
+}
+
+/* SECTION (CARD) */
+section {
+    background: linear-gradient(145deg, #1e293b, #172033);
+    border-radius: 18px;
+    padding: 25px;
+    border: 1px solid rgba(255,255,255,0.06);
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.4),
+        inset 0 1px 0 rgba(255,255,255,0.03);
+    transition: all 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* TITLES */
+h2 {
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding-bottom: 8px;
+}
+
+/* FORM GRID */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* INPUTS */
+input, select {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 14px;
+    transition: all 0.25s ease;
+} 
+
+/* INPUT FOCUS (FIXED) */
+input:focus, select:focus {
+    outline: none;
+    border-color: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34,197,94,0.2);
+}
+
+/* PLACEHOLDER */
+input::placeholder {
+    color: #6b7280;
+}
+
+/* SELECT ARROW */
+select {
+    appearance: none;
+    cursor: pointer;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 12px;
+}
+
+td button {
+    background: #ef4444;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+td button:hover {
+    background: #dc2626;
+}
+
+/* BUTTON */
+button {
+    margin-top: 15px;
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(37,99,235,0.4);
+}
+
+/* TABLE (FIXED DARK STYLE) */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    padding: 12px;
+    color: #94a3b8;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+/* ROW HOVER */
+tr:hover td {
+    background: rgba(255,255,255,0.03);
+}
+
+/* SPACING BETWEEN SECTIONS */
+section + section {
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}

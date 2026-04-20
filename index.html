@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accounting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Accounting System</h1>
+
+<nav class="navbar">
+    <button onclick="showSection('journal')">Journal Entry</button>
+    <button onclick="showSection('trial')">Trial Balance</button>
+    <button onclick="showSection('income')">Income Statement</button>
+    <button onclick="showSection('balance')">Balance Sheet</button>
+</nav>
+
+<!-- Journal Entry -->
+<section class="card main" id="journal">
+
+    <h2>Journal Entry</h2>
+
+    <div class="form-grid">
+        <input type="text" id="description" placeholder="Description">
+
+        <input type="date" id="EntryDate" placeholder="Entry Date">
+
+        <input type="text" id="accountCode" placeholder="Enter Code">
+
+        <input type="text" id="accountName" placeholder="Account Name" readonly>
+
+<!--        <select id="accountType">
+            <option value="asset">Asset</option>
+            <option value="liability">Liability</option>
+            <option value="equity">Equity</option>
+            <option value="revenue">Revenue</option>
+            <option value="expense">Expense</option>
+        </select>
+-->
+        <input type="number" id="debit" placeholder="Debit">
+        <input type="number" id="credit" placeholder="Credit">
+    </div>
+
+    <div class="form-actions">
+        <button onclick="addEntry()">Add Entry</button>
+    </div>
+
+    <table id="journalTable">
+        <tr>
+            <th>Code</th>
+            <th>Account</th>
+            <th>Type</th>
+            <th>Debit</th>
+            <th>date</th>
+            <th>Credit</th>
+            <th>Description</th>
+        </tr>
+    </table>
+
+</section>
+
+<!-- Trial Balance -->
+<section id="trial" class="card hidden">
+    <h2>Trial Balance</h2>
+    <button onclick="generateTrialBalance()">Generate</button>
+    <table id="trialTable"></table>
+</section>
+
+<!-- Income Statement -->
+<section id="income" class="card hidden">
+    <h2>Income Statement</h2>
+    <button onclick="generateIncomeStatement()">Generate</button>
+    <div id="income"></div>
+</section>
+
+<!-- Balance Sheet -->
+<section id="balance" class="card hidden">
+    <h2>Balance Sheet</h2>
+    <button onclick="generateBalanceSheet()">Generate</button>
+    <div id="balance"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
